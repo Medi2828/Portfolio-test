@@ -30,7 +30,7 @@ box-sizing: border-box;
 border-color: white;
 border-style: dashed;
 border-width:2px;
-color: black;
+/*color: black; */
 height: 50px;
 flex-wrap: nowrap;
 flex-direction: row;
@@ -53,6 +53,7 @@ justify-content: space-evenly;
     font-family: "Share Tech Mono", monospace;
     font-size: 20px;
     white-space: nowrap;
+   
 }
 .menuright{
  display: flex;
@@ -161,4 +162,8 @@ border: 2px dashed black;
 ::-webkit-scrollbar-thumb:hover{
 background-color:#07A2CC;
 border-style: solid;
+}
+html {
+    scrollbar-color: #087f99 #050b10;
+    scrollbar-width: thin;
 }
